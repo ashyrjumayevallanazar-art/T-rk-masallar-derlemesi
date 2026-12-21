@@ -82,25 +82,26 @@
     <div class="book-discovery-heading">
       <div class="small-title">Masal Sandığı · Kitap keşfi</div>
       <h2 id="book-discovery-title">Bir de kitaplara <em>bakalım.</em></h2>
-      <p>Buradaki sekiz masalı okuduktan sonra başka masal kitaplarını da merak edebilirsin. Bu bölümde Open Library'nin kitap arşivinden kitap arayabiliyorsun.</p>
+      <p>Buradaki sekiz masalı okuduktan sonra başka Türkçe masal kitaplarını da keşfedebilirsin. Bu bölümde Open Library arşivinde Türkçe baskısı bulunan kitapları arıyorum.</p>
     </div>
     <div class="book-search-box">
       <form id="bookSearchForm" autocomplete="off">
         <label for="bookQuery">Kitap adı veya konu yaz</label>
         <div class="book-search-line">
-          <input type="search" id="bookQuery" name="bookQuery" value="Turkish fairy tales" placeholder="Örn: Turkish fairy tales" maxlength="80" required>
+          <input type="search" id="bookQuery" name="bookQuery" value="Türk masalları" placeholder="Örn: Türk masalları, Keloğlan" maxlength="80" required>
           <button type="submit" id="bookSearchButton" class="btn dark">Kitap ara ↗</button>
         </div>
       </form>
       <div class="book-suggestions">
         <span>Örnek aramalar:</span>
-        <button type="button" data-book-query="Turkish fairy tales">Türk masalları</button>
-        <button type="button" data-book-query="Nasreddin Hodja">Nasreddin Hoca</button>
-        <button type="button" data-book-query="fairy tales">Dünya masalları</button>
+        <button type="button" data-book-query="Türk masalları">Türk masalları</button>
+        <button type="button" data-book-query="Keloğlan">Keloğlan</button>
+        <button type="button" data-book-query="Nasreddin Hoca">Nasreddin Hoca</button>
+        <button type="button" data-book-query="Anadolu masalları">Anadolu masalları</button>
       </div>
-      <p class="book-api-explain"><strong>Bu bölüm nasıl çalışıyor?</strong> Arama yaptığında JavaScript, <a href="https://openlibrary.org/dev/docs/api/search" target="_blank" rel="noopener noreferrer">Open Library API</a> üzerinden kitap bilgilerini alıyor. Kitap adı, yazar, basım yılı ve varsa kapak görselini gösteriyor. Kitap bilgileri internetten geldiği için bu bölümde bağlantı gerekli; kendi sekiz masalımızı okumak içinse internet gerekmiyor.</p>
+      <p class="book-api-explain"><strong>Bu bölüm nasıl çalışıyor?</strong> Arama yaptığında JavaScript, <a href="https://openlibrary.org/dev/docs/api/search" target="_blank" rel="noopener noreferrer">Open Library API</a> üzerinden Türkçe baskısı bulunan kitapları arıyor. Kitap adı, yazar, basım yılı ve varsa kapak görselini gösteriyor. Open Library'de her Türk masalı bulunmayabilir. Burada internet gerekir; sitemizdeki sekiz masal ise internetsiz okunabilir.</p>
     </div>
-    <p id="bookStatus" class="book-status" role="status" aria-live="polite">Kitapları görmek için bir arama yap.</p>
+    <p id="bookStatus" class="book-status" role="status" aria-live="polite">Türkçe masal kitaplarını görmek için bir arama yap.</p>
     <div id="bookResults" class="book-results" aria-label="Open Library kitap arama sonuçları"></div>
   </div>
 </section>

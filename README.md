@@ -66,11 +66,11 @@ Analiz işlemleri ve asıl grafik dosyaları **Google Colab'da** hazırlandı. W
 
 Masal metinlerini inceledikten sonra siteye bir de **Masal Kitapları Keşfet** bölümü ekledim. Çünkü sitemde sekiz masal var; bunları okuyan birinin başka masal kitaplarını da araştırabilmesini istedim.
 
-Bu bölümde **Open Library API** kullanılıyor. Arama kutusuna bir kitap adı ya da konu yazınca JavaScript, Open Library'ye bir istek gönderiyor. API'den gelen kitap adını, yazarı, ilk yayımlanma yılını ve varsa kapak resmini kartlar hâlinde gösteriyor. Her kitabın Open Library sayfasına gitmek için bağlantısı da bulunuyor.
+Bu bölümde **Open Library API** kullanılıyor. Arama kutusuna bir kitap adı ya da konu yazınca JavaScript, aramaya `language:tur` filtresini ekleyerek Türkçe baskısı bulunan kitapları arıyor. `lang=tr` ayarı da Türkçe baskıları tercih etmesini sağlıyor. Ancak bazı kitapların başlığı arşivde özgün dilinde kayıtlı olabilir. API'den gelen kitap adını, yazarı, ilk yayımlanma yılını ve varsa kapak resmini kartlar hâlinde gösteriyor. Her kitabın Open Library sayfasına gitmek için bağlantısı da bulunuyor.
 
-Örnek olarak “Turkish fairy tales”, “Nasreddin Hodja” ve “fairy tales” aramaları ekledim. Bunlar hazır kitap verileri değil, yalnızca arama önerileri. Kitapların bilgileri **arama sırasında API'den** geliyor. Bu nedenle internet bağlantısı gerekiyor. API yanıt vermezse veya arama sonucu bulunmazsa sayfada açıklayıcı bir mesaj görünüyor; kendi sekiz masalımız bundan etkilenmiyor.
+Örnek olarak “Türk masalları”, “Keloğlan”, “Nasreddin Hoca” ve “Anadolu masalları” aramalarını ekledim. Bunlar hazır kitap verileri değil, yalnızca arama önerileri. Kitapların bilgileri **arama sırasında API'den** geliyor. Bu nedenle internet bağlantısı gerekiyor. API yanıt vermezse veya arama sonucu bulunmazsa sayfada açıklayıcı bir mesaj görünüyor; kendi sekiz masalımız bundan etkilenmiyor.
 
-Bu API'yi seçmemin nedeni, masal temamıza uygun bir kitap arşivi sunması ve kullanıcıların farklı masal kitaplarını keşfetmesini sağlaması. `script.js` içinde arama isteği, gelen JSON verisinin okunması ve kitap kartlarının oluşturulması yer alıyor.
+Bu API'yi seçmemin nedeni, masal temamıza uygun kitapları arayabilmek. Aramayı özellikle Türkçe baskılara yönlendirdim; yine de Open Library'de her Türk masalı bulunmayabilir. `script.js` içinde arama isteği, gelen JSON verisinin okunması ve kitap kartlarının oluşturulması yer alıyor.
 
 Kullandığım kaynaklar:
 - Open Library Search API: https://openlibrary.org/dev/docs/api/search

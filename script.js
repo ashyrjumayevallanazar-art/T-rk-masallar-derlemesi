@@ -127,7 +127,9 @@ function setupBookDiscovery(){
   function createBookCard(book){
     const card=createEl("article","book-result");
     const coverBox=createEl("div","book-result-cover");
-    const title=String(book.title||"Kitap adı belirtilmemiş");
+    const turkishEditions=Array.isArray(book.editions?.docs)?book.editions.docs.filter(e=>Array.isArray(e.language)&&e.language.includes("tur")):[];
+    const turkishTitle=turkishEditions.find(e=>typeof e.title==="string"&&e.title.trim())?.title;
+    const title=String(turkishTitle||book.title||"Kitap adı belirtilmemiş");
     const coverId=Number(book.cover_i);
     if(Number.isSafeInteger(coverId)&&coverId>0){
       const img=document.createElement("img");
@@ -174,13 +176,14 @@ function setupBookDiscovery(){
     button.disabled=true;
     button.textContent="Aranıyor…";
     results.replaceChildren();
-    status.textContent="Open Library'den kitaplar aranıyor…";
+    status.textContent="Open Library'de Türkçe baskısı bulunan kitaplar aranıyor…";
     const timer=setTimeout(()=>controller.abort(),12000);
 
     try{
       const params=new URLSearchParams({
-        q:query,
-        fields:"key,title,author_name,first_publish_year,cover_i",
+        q:query+" language:tur",
+        lang:"tr",
+        fields:"key,title,author_name,first_publish_year,cover_i,editions,editions.title,editions.language",
         limit:"12"
       });
       const response=await fetch("https://openlibrary.org/search.json?"+params.toString(),{
@@ -194,11 +197,11 @@ function setupBookDiscovery(){
       const books=data.docs.filter(item=>item&&typeof item.title==="string"&&item.title.trim()).slice(0,12);
       books.forEach(book=>results.append(createBookCard(book)));
       if(!books.length){
-        status.textContent="Bu aramada kitap bulunamadı. Başka bir kelime dene.";
+        status.textContent="Bu arama için Türkçe baskısı bulunan kitap çıkmadı. Keloğlan veya Anadolu masalları diye aramayı dene.";
       }else{
         const total=Number(data.num_found??data.numFound);
         const totalMessage=Number.isFinite(total)?" (toplam "+total.toLocaleString("tr-TR")+" sonuç)":"";
-        status.textContent=books.length+" kitap gösteriliyor"+totalMessage+". Kitap bilgileri Open Library'den alındı.";
+        status.textContent=books.length+" kitap gösteriliyor"+totalMessage+". Türkçe baskı filtresi uygulandı; bilgiler Open Library'den alındı.";
       }
     }catch(error){
       if(mySearch!==searchNumber)return;
