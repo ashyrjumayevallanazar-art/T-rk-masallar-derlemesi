@@ -76,6 +76,14 @@ Kullandığım kaynaklar:
 - Open Library Search API: https://openlibrary.org/dev/docs/api/search
 - Open Library Covers API: https://openlibrary.org/dev/docs/api/covers
 
+## Final projesi – Grafikler ve dosyalar
+
+Google Colab'da hazırladığım analiz sonuçlarını GitHub'da da kolayca bulunabilmesi için `grafikler/` klasöründe topladım. Burada kelime sıklığı, masal uzunlukları, farklı kelime sayıları ve kelime bulutunun **özet gösterimi** yer alıyor. İki CSV tablosunu da ekledim.
+
+**Küçük bir not:** `grafikler/` içindeki SVG görselleri Colab'dan çıkan sayılarla hazırladım; Colab'da çizilen asıl PNG dosyalarının birebir aynısı değiller. Asıl PNG grafiklerini görmek veya yeniden üretmek için `analiz/masal_analizi.ipynb` dosyasını Google Colab'da çalıştırmak gerekiyor. Notebook'un sonundaki hücre bu görselleri ZIP olarak indiriyor.
+
+Bu final çalışmasında yeni eklenen bölümler şunlar: masalların metin analizi, kelime karşılaştırmaları ve Türkçe masal kitapları için Open Library API araması. Sekiz masalın kendisi internet olmadan açılabilir; API'den kitap getirebilmek için internet gerekiyor.
+
 ## Masalların kaynakları
 
 Masalların kaynak bağlantılarını web sitesinin **Kaynaklar** bölümüne ve önceki vize raporuna ekledim. Sitedeki metinler geleneksel masalların çocuklar için sadeleştirilmiş uyarlamalarıdır.
