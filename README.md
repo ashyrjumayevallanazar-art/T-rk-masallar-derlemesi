@@ -62,6 +62,12 @@ Analiz işlemleri ve asıl grafik dosyaları **Google Colab'da** hazırlandı. W
 - `veriler/analiz_sonuclari.json` – Colab'dan çıkan gerçek analiz sonuçları
 - `script.js` – Analiz sonuçlarının sayfada gösterilmesi
 
+## Analizden çıkardığım sonuçlar
+
+Google Colab'da sekiz masalı incelediğimde toplam **3.604 kelime** olduğunu gördüm. En uzun masal **Dört Öğüt (550 kelime)**, en kısa masal ise **Nardaniye Hanım (373 kelime)**. En çok geçen kelimeler arasında **küçük (26 kez)**, **varmış (23 kez)** ve **Keloğlan (19 kez)** var. “Varmış” gibi kelimeler masal anlatımında sık kullanıldığı için bunların üst sıralarda çıkmasını normal buldum.
+
+Anahtar kelime tablosunda “öğüt”, “tilki”, “tuz”, “şehzade” gibi masallarla ilgili kelimeler yer alıyor. Fakat “nin” gibi anlamsız parçalar da çıktı; çünkü kullandığım analiz Türkçe ekleri ayırıp kelimelerin köklerini bulmuyor. Bu yüzden sonucu yorumlarken sadece kelime sayılarına bakmıyorum. Daha ayrıntılı açıklamaları Colab notebook'unun **9. bölümüne** ekledim.
+
 ## Final projesi – Masal kitapları keşfet
 
 Masal metinlerini inceledikten sonra siteye bir de **Masal Kitapları Keşfet** bölümü ekledim. Çünkü sitemde sekiz masal var; bunları okuyan birinin başka masal kitaplarını da araştırabilmesini istedim.

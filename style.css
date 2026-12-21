@@ -143,3 +143,11 @@ dialog{border:0;border-radius:10px;padding:0;width:min(730px,calc(100% - 22px));
   .site-head .nav{gap:5px 10px}
   .site-head .nav a{font-size:11px}
 }
+
+/* Final analiz yorumlarının okunabilir olması için */
+.analysis-interpretation{margin:23px 0 0;padding:25px 28px;border-radius:9px;border:1px solid var(--line);background:var(--cream);max-width:100%}
+.analysis-interpretation h3{font:500 30px/1.2 Georgia,serif;margin:9px 0 15px;color:var(--dark)}
+.analysis-interpretation p{font-size:15px;line-height:1.8;color:#594e43;margin:0 0 14px}
+.analysis-interpretation p:last-child{margin-bottom:0}
+.analysis-interpretation-foot{font-size:13px!important;color:var(--muted)!important}
+@media(max-width:590px){.analysis-interpretation{padding:20px 16px}.analysis-interpretation h3{font-size:25px}}

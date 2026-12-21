@@ -71,6 +71,14 @@
         <button type="button" id="analysisRead" class="btn dark analysis-read">Bu masalı oku ↗</button>
       </article>
     </div>
+
+    <div class="analysis-interpretation">
+      <div class="small-title">Sonuçları nasıl yorumladım?</div>
+      <h3>Masallar bize neler söylüyor?</h3>
+      <p>İncelediğim sekiz masalda toplam <strong>3.604 kelime</strong> bulunuyor. En uzun masal <strong>Dört Öğüt (550 kelime)</strong>, en kısa masal ise <strong>Nardaniye Hanım (373 kelime)</strong>. Uzun masallarda farklı kelimelerin daha fazla görülebildiğini fark ettim; ancak bu, tek başına dilin daha zengin olduğunu kanıtlamıyor.</p>
+      <p>Kelime sıklığında <strong>“küçük” 26</strong>, <strong>“varmış” 23</strong> ve <strong>“keloğlan” 19</strong> kez geçiyor. “Varmış” gibi sözcükler masal anlatım tarzını yansıtıyor. TF-IDF ile bulunan anahtar kelimeler çoğunlukla masallarla ilgili olsa da “nin” gibi tek başına anlamlı olmayan parçalar da var. Bu nedenle otomatik sonuçları yorumlarken dikkatli olmak gerekiyor.</p>
+      <p class="analysis-interpretation-foot">Bu sayılar, Google Colab'da analiz ettiğim masal metinlerinden geldi. Kök bulma yapılmadığı için örneğin “yol” ve “yolda” farklı kelimeler olarak sayıldı.</p>
+    </div>
     <p class="analysis-note"><strong>Analiz hakkında:</strong> Kelime sayımı, anahtar kelime çıkarımı (TF-IDF) ve orijinal grafikler Google Colab'da yapıldı. Bu sayfadaki grafik ve kelime görünümü, Colab'dan kaydedilen sayıları web tasarımına uygun şekilde gösteriyor. “Varmış” ve “vermiş” gibi masal anlatım kalıpları da sayımda yer alıyor. Anahtar kelimeler otomatik seçildiği için bazı ifadeler tek başına anlamlı olmayabilir.</p>
   </div>
 </section>
