@@ -35,79 +35,60 @@ updateCounters();renderFilters();renderCards();
    Tarayici metin analizi yapmiyor; sadece kaydedilmis sonuclari gosteriyor. */
 const colabResults = {"aciklama":"Google Colab'da masal metinlerinden hesaplanan sonuçlar. Kelimeler köklerine ayrılmadı.","genel":{"masal_sayisi":8,"toplam_kelime":3604,"en_sik_kelimeler":[{"kelime":"küçük","adet":26},{"kelime":"varmış","adet":23},{"kelime":"keloğlan","adet":19},{"kelime":"padişah","adet":18},{"kelime":"adam","adet":17},{"kelime":"vermiş","adet":17},{"kelime":"nardaniye","adet":16},{"kelime":"şehzade","adet":15},{"kelime":"uzun","adet":14},{"kelime":"kız","adet":14},{"kelime":"büyük","adet":13},{"kelime":"çıkmış","adet":12},{"kelime":"tilki","adet":12},{"kelime":"sormuş","adet":12},{"kelime":"yola","adet":11}]},"masallar":[{"id":"dort-ogut","title":"Dört Öğüt","category":"Akıl","kelime_sayisi":550,"farkli_kelime_sayisi":396,"anahtar_kelimeler":["öğüt","adam","köyüne","bilmediğin","evin"]},{"id":"degirmenci-tilki","title":"Değirmenci ile Tilki","category":"Kurnazlık","kelime_sayisi":426,"farkli_kelime_sayisi":308,"anahtar_kelimeler":["tilki","değirmenci","çak","tavuk","değirmenciyle"]},{"id":"fatmacik-yusufcuk","title":"Fatmacık ile Yusufçuk","category":"Dayanışma","kelime_sayisi":420,"farkli_kelime_sayisi":302,"anahtar_kelimeler":["fatmacık","yusufçuk","nine","onları","geyik"]},{"id":"altin-bulbul","title":"Keloğlan ve Altın Bülbül","category":"Macera","kelime_sayisi":523,"farkli_kelime_sayisi":375,"anahtar_kelimeler":["bülbül","altın bülbül","keloğlan","altın","kuşu"]},{"id":"tuz-kadar-sevgi","title":"Tuz Kadar Sevgi","category":"Değerler","kelime_sayisi":503,"farkli_kelime_sayisi":331,"anahtar_kelimeler":["tuz","kızının","padişah","seviyorum","eksik"]},{"id":"uc-turunclar","title":"Üç Turunçlar","category":"Macera","kelime_sayisi":402,"farkli_kelime_sayisi":283,"anahtar_kelimeler":["şehzade","peri","peri kızı","turuncu","devin"]},{"id":"nardaniye","title":"Nardaniye Hanım","category":"Değerler","kelime_sayisi":373,"farkli_kelime_sayisi":278,"anahtar_kelimeler":["nardaniye","nin","kırk","nardaniye nin","ışığına"]},{"id":"keloglan-nohut","title":"Keloğlan Masalı (Bir Nohut)","category":"Kurnazlık","kelime_sayisi":407,"farkli_kelime_sayisi":296,"anahtar_kelimeler":["keloğlan","nohut","gerçek","tek nohut","vermiş keloğlan"]}]};
 function renderColabAnalysis(){
-  const root = document.getElementById("kelime-dunyasi");
+  const root=document.getElementById("kelime-dunyasi");
   if(!root)return;
-  const data=colabResults, all=data.masallar, words=data.genel.en_sik_kelimeler;
+  const data=colabResults;
   document.getElementById("analysisStoryCount").textContent=String(data.genel.masal_sayisi);
   document.getElementById("analysisWordCount").textContent=data.genel.toplam_kelime.toLocaleString("tr-TR");
-  document.getElementById("analysisTopWord").textContent=words[0].kelime;
+  document.getElementById("analysisTopWord").textContent=data.genel.en_sik_kelimeler[0].kelime;
 
-  const cloud=document.getElementById("analysisCloud");
-  const largest=words[0].adet;
-  function showCloudWords(){
-    cloud.replaceChildren();
-    words.forEach((item)=>{
-      const w=document.createElement("span");
-      w.textContent=item.kelime;
-      w.style.fontSize=(16+35*item.adet/largest).toFixed(0)+"px";
-      w.title=item.kelime+" — "+item.adet+" kez";
-      cloud.append(w);
-    });
-  }
-  const colabCloud=document.createElement("img");
-  colabCloud.src="grafikler/kelime_bulutu.png";
-  colabCloud.alt="Google Colab'da sekiz masalın kelimelerinden hazırlanan özgün kelime bulutu";
-  colabCloud.loading="lazy";
-  colabCloud.addEventListener("error",showCloudWords,{once:true});
-  cloud.append(colabCloud);
-
-  function barRow(container,label,count,maximum){
-    const row=document.createElement("div");row.className="analysis-bar-row";
-    const word=document.createElement("span");word.className="analysis-bar-label";word.textContent=label;
-    const track=document.createElement("div");track.className="analysis-bar-track";
-    const fill=document.createElement("div");fill.className="analysis-bar-fill";
-    fill.style.width=(count/maximum*100).toFixed(1)+"%";
-    track.append(fill);
-    const value=document.createElement("span");value.className="analysis-bar-val";value.textContent=String(count);
-    row.append(word,track,value);container.append(row);
-  }
-  const frequency=document.getElementById("analysisFrequency");
-  words.slice(0,10).forEach(item=>barRow(frequency,item.kelime,item.adet,largest));
-  const lengths=document.getElementById("analysisLengths");
-  const sorted=[...all].sort((a,b)=>b.kelime_sayisi-a.kelime_sayisi);
-  const max=sorted[0].kelime_sayisi;
-  sorted.forEach(item=>barRow(lengths,item.title,item.kelime_sayisi,max));
+  const imageList=root.querySelectorAll(".analysis-original-figure img");
+  let missing=0;
+  imageList.forEach(img=>{
+    img.addEventListener("error",()=>{
+      missing++;
+      const notice=document.createElement("p");
+      notice.className="analysis-image-missing";
+      notice.textContent="Bu Colab görseli henüz GitHub klasörüne eklenmedi.";
+      img.replaceWith(notice);
+      document.getElementById("analysisFileNotice").textContent=
+        "Özgün PNG dosyalarını Google Colab'da oluşturdum; hepsini GitHub'daki grafikler klasörüne de eklemek gerekiyor.";
+    },{once:true});
+  });
 
   const select=document.getElementById("analysisStorySelect");
-  all.forEach(item=>{
+  const details=document.getElementById("analysisSelectedDetails");
+  const storiesData=data.masallar;
+  storiesData.forEach(item=>{
     const option=document.createElement("option");
-    option.value=item.id;option.textContent=item.title;select.append(option);
+    option.value=item.id;option.textContent=item.title;
+    select.append(option);
   });
-  let selectedId=all[0].id;
-  function updateSelected(){
-    const current=all.find(item=>item.id===select.value);
-    if(!current)return;
-    selectedId=current.id;
-    const details=document.getElementById("analysisSelectedDetails");details.replaceChildren();
-    const nums=document.createElement("div");nums.className="analysis-mini-numbers";
-    [[current.kelime_sayisi,"Toplam kelime"],[current.farkli_kelime_sayisi,"Farklı kelime"]].forEach(([value,label])=>{
-      const item=document.createElement("div");
-      const strong=document.createElement("strong");strong.textContent=String(value);
+  let selected=storiesData[0].id;
+  function showDetails(){
+    const item=storiesData.find(t=>t.id===select.value);
+    if(!item)return;
+    selected=item.id;
+    details.replaceChildren();
+    const numbers=document.createElement("div");numbers.className="analysis-mini-numbers";
+    [[item.kelime_sayisi,"Toplam kelime"],[item.farkli_kelime_sayisi,"Farklı kelime"]].forEach(([number,label])=>{
+      const card=document.createElement("div");
+      const strong=document.createElement("strong");strong.textContent=number;
       const small=document.createElement("small");small.textContent=label;
-      item.append(strong,small);nums.append(item);
+      card.append(strong,small);numbers.append(card);
     });
-    const title=document.createElement("div");title.className="analysis-keys-title";title.textContent="Öne çıkan kelimeler";
+    const title=document.createElement("div");title.className="analysis-keys-title";title.textContent="Anahtar kelimeler";
     const tags=document.createElement("div");tags.className="analysis-keys";
-    current.anahtar_kelimeler.forEach(keyword=>{
-      const chip=document.createElement("span");chip.className="analysis-key";chip.textContent=keyword;tags.append(chip);
+    item.anahtar_kelimeler.forEach(word=>{
+      const span=document.createElement("span");span.className="analysis-key";span.textContent=word;tags.append(span);
     });
-    details.append(nums,title,tags);
+    details.append(numbers,title,tags);
   }
-  select.addEventListener("change",updateSelected);
-  updateSelected();
+  select.addEventListener("change",showDetails);
+  showDetails();
   document.getElementById("analysisRead").addEventListener("click",()=>{
-    const index=stories.findIndex(story=>story.id===selectedId);
-    if(index>=0)openStory(index);
+    const i=stories.findIndex(t=>t.id===selected);
+    if(i>=0)openStory(i);
   });
 }
 renderColabAnalysis();

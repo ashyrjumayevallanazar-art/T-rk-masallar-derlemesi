@@ -1,107 +1,68 @@
 # Masal Sandığı – Anadolu'dan Hikâyeler
 
-Merhaba, ben Allanazar Ashyrjumayev. Bu projeyi Programlamaya Giriş dersinde hazırladım. Türk masallarını bir araya getirip sade, kolay okunabilen bir web sayfası oluşturmak istedim. Sitede sekiz masal bulunuyor. Her masalın ayrı kapak resmi var ve kullanıcılar istedikleri masalı seçip okuyabiliyor.
+Merhaba, ben Allanazar Ashyrjumayev. Programlamaya Giriş dersindeki vize projemde **Masal Sandığı** adında bir web sitesi hazırladım. Sitede sekiz Türk masalı bulunuyor. Masalları okumak, aramak, favorilere eklemek ve okundu olarak işaretlemek mümkün.
 
-## Yeni ödevde ne yaptım?
+Final projesinde aynı site üzerinden devam ettim. Bu kez masalların metinlerini Python ile inceledim ve siteye kitap arama özelliği ekledim.
 
-Vize projemde HTML, CSS ve JavaScript kodlarının hepsi `index.html` dosyasının içindeydi. Hocamızın yeni yönergesinde bunları **üç farklı dosyaya ayırmamız** istendi.
+## Projedeki dosyalar
 
-Bunun için sayfanın HTML kısmını `index.html` içinde bıraktım. Renkleri, yazı tiplerini ve sayfanın görünümünü düzenleyen kodları `style.css` dosyasına; arama, masal açma ve diğer düğmelerin çalışmasını sağlayan kodları da `script.js` dosyasına taşıdım. Böylece kodları daha düzenli bir şekilde incelemek mümkün oldu.
+- `index.html`: Web sayfasının HTML bölümü.
+- `style.css`: Renkler, yazı tipleri, kartlar ve telefon ekranına uyum.
+- `script.js`: Masalların listesi, arama ve favori işlemleri, analiz sonuçlarının gösterilmesi, kitap arama API'si.
+- `analiz/masal_analizi.ipynb`: Google Colab'da kullandığım Python kodları.
+- `veriler/masallar.json`: Sitedeki sekiz masalın metinleri.
+- `veriler/analiz_sonuclari.json`: Colab'da elde ettiğim sayılar.
+- `grafikler/`: Analiz tabloları. Colab'dan indirilen özgün PNG grafiklerini de bu klasöre eklemek gerekiyor.
+- `README.md`: Projemi anlattığım bu dosya.
 
-## Projenin üç ana dosyası
+Depoda önceki vize çalışmamın PDF raporu ve `main.tex` dosyası da var.
 
-- **index.html:** Sayfanın başlıkları, menüsü, masal kartlarının bulunduğu alan ve okuma penceresinin HTML yapısı.
-- **style.css:** Sayfanın renkleri, yazı tipleri, kartların görünümü ve telefona uygun yerleşim.
-- **script.js:** Masalların bilgileri, arama kutusu, filtreler, favoriler, okundu işareti ve okuma penceresinin çalışması.
+## Siteyi nasıl açabilirsiniz?
 
-Ayrıca şu an okuduğun **README.md** dosyası projenin açıklaması için var. Depoda önceki vize çalışmama ait **PDF raporu** ve **main.tex** dosyası da bulunuyor. Bunlar üç ana kod dosyasından ayrı.
+GitHub sayfasındaki **Code → Download ZIP** seçeneğiyle dosyaları indirin. ZIP'i klasöre çıkardıktan sonra `index.html` dosyasını tarayıcıda açın. HTML, CSS ve JavaScript dosyalarının aynı klasörde bulunması gerekiyor.
 
-HTML dosyasında CSS ve JavaScript bağlantılarını şu şekilde kullandım:
+Sekiz masalı internet olmadan da okuyabilirsiniz. Fakat kitap arama bölümü Open Library'ye bağlandığı için internet gerekiyor.
 
-```html
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
-```
+## Final projesinde yaptığım metin analizi
 
-İlk satır CSS dosyasını, ikinci satır JavaScript dosyasını sayfaya bağlıyor.
+Sitemdeki sekiz masalı Google Colab'da açtım. Python ile kelimeleri saydım, her masalda geçen farklı kelime sayısını hesapladım ve en sık kullanılan kelimeleri buldum.
 
-## Projeyi nasıl açabilirsiniz?
+Ardından masalları birbirleriyle karşılaştırdım. Anahtar kelimeleri belirlemek için **TF-IDF**, grafikler için **Matplotlib**, kelime bulutu için de **WordCloud** kullandım.
 
-1. GitHub sayfasında **Code > Download ZIP** seçeneğine tıklayıp projeyi indirin.
-2. ZIP dosyasını bilgisayarınızda bir klasöre çıkarın.
-3. `index.html`, `style.css` ve `script.js` dosyalarının aynı klasörde olduğundan emin olun.
-4. `index.html` dosyasına çift tıklayıp bir internet tarayıcısında açın.
+Analizde toplam **3.604 kelime** çıktı. En uzun masal **Dört Öğüt (550 kelime)**, en kısa masal **Nardaniye Hanım (373 kelime)**. En sık geçen kelimelerden bazıları **küçük (26 kez)**, **varmış (23 kez)** ve **keloğlan (19 kez)**.
 
-Masal metinleri ve kapak resimleri dosyalarda kayıtlı olduğu için internet olmadan da okunabiliyor. Kaynak bağlantılarını açmak için ise internet gerekiyor.
+Kelime bulutunda sık geçen kelimeler daha büyük görünüyor. Bence “varmış” kelimesinin sık çıkması masalların anlatım şekliyle ilgili. Bazı otomatik anahtar kelimeler ise tek başına anlamlı çıkmadı. Örneğin “nin” ifadesi önemli bir anahtar kelime sayılmaz. Çünkü bu analiz Türkçe kelimelerin eklerini ayrıntılı olarak incelemiyor.
 
-## Sitede neler var?
+**Önemli:** Analiz ve özgün PNG grafiklerin tamamını Google Colab'da oluşturdum. Web sitesinde bu PNG'leri göstermek üzere dosya yolları bulunuyor. PNG'ler GitHub'a yüklenmediğinde site bu durumu belirtiyor; başka bir grafik uydurup göstermiyor.
 
-Sitede sekiz Türk masalı bulunuyor: Dört Öğüt, Değirmenci ile Tilki, Fatmacık ile Yusufçuk, Keloğlan ve Altın Bülbül, Tuz Kadar Sevgi, Üç Turunçlar, Nardaniye Hanım ve Keloğlan Masalı (Bir Nohut).
+## Kitap arama bölümü
 
-Masalları arama kutusundan bulmak, türüne göre seçmek, favorilere eklemek ve okundu olarak işaretlemek mümkün. Ayrıca rastgele masal seçme düğmesi ve okuma sırasında yazıyı büyütüp küçültme seçenekleri var.
+Siteme **“Bir de kitaplara bakalım”** adlı bir bölüm ekledim. Burada Open Library API'sini kullanarak kitap arayabiliyorum.
 
-## Kodun çalışma mantığı
+Örnek aramalar arasında **Türk masalları, Keloğlan, Nasreddin Hoca ve Anadolu masalları** var. Arama yaptığımda JavaScript, Open Library'den gelen kitap adı, yazar, tarih ve varsa kapak bilgilerini ekranda gösteriyor. Türkçe baskısı bulunan kitapları bulmak için `language:tur` filtresini kullandım.
 
-`script.js` dosyasında masallar `stories` adlı bir dizide tutuluyor. `visibleStories()` arama ve filtreye uygun masalları buluyor. `renderCards()` bunları sayfada kart olarak gösteriyor. Kullanıcı bir masala bastığında `openStory()` ve `showStory()` hikâyeyi açıyor.
+Bu API'yi seçtim çünkü kendi sitemdeki masalları okuyanların başka masal kitaplarını da keşfetmesini istedim. Open Library'de her kitabın kaydı bulunmayabilir ve bazı kitap başlıkları farklı dillerde görünebilir.
 
-Favoriler ve okundu işaretleri tarayıcının `localStorage` alanına kaydedilmeye çalışılıyor. Böylece üyelik oluşturmadan bu işaretler saklanabiliyor. `style.css` içindeki `@media` kuralları da sayfanın telefon ve bilgisayar ekranlarında farklı şekilde yerleşmesini sağlıyor.
+## Kodun kısa mantığı
 
-Bu ödevde amacım sitenin özelliklerini değiştirmek değil, aynı projeyi hocamızın istediği gibi **harici CSS ve JavaScript dosyalarıyla** çalışır duruma getirmekti.
+`script.js` dosyasında masallar `stories` dizisinde tutuluyor. `visibleStories()` arama ve filtreleme yapıyor, `renderCards()` masal kartlarını ekranda gösteriyor. Masal kartına basılınca okuma penceresi açılıyor.
 
-## Final projesi – Masalların kelime dünyası
+Finalde eklediğim **Masalların Kelime Dünyası** bölümü Colab'dan kaydettiğim analiz sayılarını kullanıyor. Grafik çizme işlemi web sitesinde yeniden yapılmıyor.
 
-Final çalışması için aynı Masal Sandığı sitesini geliştirmeye devam ediyorum. Sekiz masalın metinlerini **Google Colab'da Python ile analiz ettim**. Hangi kelimelerin en çok geçtiğini, masalların uzunluklarını, farklı kelime sayılarını ve masallardaki anahtar kelimeleri karşılaştırdım. Bu sonuçları sitenin **Masalların Kelime Dünyası** bölümüne ekledim.
+Kitap arama bölümünde ise JavaScript'in `fetch()` fonksiyonu Open Library API'sinden veri alıyor. Gelen kitap bilgilerini kartlara dönüştürüp ekranda gösteriyor.
 
-Bu bölümde bir kelime görünümü, sık kullanılan kelimeleri gösteren çubuklar ve sekiz masalın uzunluk karşılaştırması bulunuyor. Ayrıca bir masal seçilince o masalın kelime sayısı ve otomatik seçilen anahtar kelimeleri görünüyor. İstenirse oradan doğrudan masalı okumak da mümkün.
+## Kaynaklar
 
-Analiz işlemleri ve asıl grafik dosyaları **Google Colab'da** hazırlandı. Web sayfası analiz yapmıyor; Colab'dan çıkan sayıları kendi tasarımına uygun olarak gösteriyor. Kelime kökleri birleştirilmediği için “yol” ve “yolda” gibi sözcükler ayrı sayılıyor. Otomatik anahtar kelimeler arasında tek başına anlamı az olan ifadeler de bulunabilir.
+Masalların derleme bağlantıları web sitesinin **Kaynaklar** bölümünde bulunuyor. Masal metinleri geleneksel anlatılardan yararlanılarak çocuklar için düzenlenmiş uyarlamalardır.
 
-İlgili dosyalar:
-- `analiz/masal_analizi.ipynb` – Python kodlarım ve grafik üretme adımları
-- `veriler/masallar.json` – Sekiz masalın metinleri
-- `veriler/analiz_sonuclari.json` – Colab'dan çıkan gerçek analiz sonuçları
-- `script.js` – Analiz sonuçlarının sayfada gösterilmesi
+Open Library API: https://openlibrary.org/dev/docs/api/search
 
-## Analizden çıkardığım sonuçlar
+Open Library kapak görselleri: https://openlibrary.org/dev/docs/api/covers
 
-Google Colab'da sekiz masalı incelediğimde toplam **3.604 kelime** olduğunu gördüm. En uzun masal **Dört Öğüt (550 kelime)**, en kısa masal ise **Nardaniye Hanım (373 kelime)**. En çok geçen kelimeler arasında **küçük (26 kez)**, **varmış (23 kez)** ve **Keloğlan (19 kez)** var. “Varmış” gibi kelimeler masal anlatımında sık kullanıldığı için bunların üst sıralarda çıkmasını normal buldum.
+## Proje bağlantısı
 
-Anahtar kelime tablosunda “öğüt”, “tilki”, “tuz”, “şehzade” gibi masallarla ilgili kelimeler yer alıyor. Fakat “nin” gibi anlamsız parçalar da çıktı; çünkü kullandığım analiz Türkçe ekleri ayırıp kelimelerin köklerini bulmuyor. Bu yüzden sonucu yorumlarken sadece kelime sayılarına bakmıyorum. Daha ayrıntılı açıklamaları Colab notebook'unun **9. bölümüne** ekledim.
+GitHub: https://github.com/ashyrjumayevallanazar-art/T-rk-masallar-derlemesi
 
-## Final projesi – Masal kitapları keşfet
-
-Masal metinlerini inceledikten sonra siteye bir de **Masal Kitapları Keşfet** bölümü ekledim. Çünkü sitemde sekiz masal var; bunları okuyan birinin başka masal kitaplarını da araştırabilmesini istedim.
-
-Bu bölümde **Open Library API** kullanılıyor. Arama kutusuna bir kitap adı ya da konu yazınca JavaScript, aramaya `language:tur` filtresini ekleyerek Türkçe baskısı bulunan kitapları arıyor. `lang=tr` ayarı da Türkçe baskıları tercih etmesini sağlıyor. Ancak bazı kitapların başlığı arşivde özgün dilinde kayıtlı olabilir. API'den gelen kitap adını, yazarı, ilk yayımlanma yılını ve varsa kapak resmini kartlar hâlinde gösteriyor. Her kitabın Open Library sayfasına gitmek için bağlantısı da bulunuyor.
-
-Örnek olarak “Türk masalları”, “Keloğlan”, “Nasreddin Hoca” ve “Anadolu masalları” aramalarını ekledim. Bunlar hazır kitap verileri değil, yalnızca arama önerileri. Kitapların bilgileri **arama sırasında API'den** geliyor. Bu nedenle internet bağlantısı gerekiyor. API yanıt vermezse veya arama sonucu bulunmazsa sayfada açıklayıcı bir mesaj görünüyor; kendi sekiz masalımız bundan etkilenmiyor.
-
-Bu API'yi seçmemin nedeni, masal temamıza uygun kitapları arayabilmek. Aramayı özellikle Türkçe baskılara yönlendirdim; yine de Open Library'de her Türk masalı bulunmayabilir. `script.js` içinde arama isteği, gelen JSON verisinin okunması ve kitap kartlarının oluşturulması yer alıyor.
-
-Kullandığım kaynaklar:
-- Open Library Search API: https://openlibrary.org/dev/docs/api/search
-- Open Library Covers API: https://openlibrary.org/dev/docs/api/covers
-
-## Final projesi – Grafikler ve dosyalar
-
-Özgün Colab kelime bulutu `grafikler/kelime_bulutu.png` adıyla yüklendiğinde web sayfası resmi doğrudan gösterecek; dosya henüz yüklenmemişse Colab sayılarına dayanan küçük bir kelime görünümü gösteriliyor.
-
-
-Google Colab'da hazırladığım analiz sonuçlarını GitHub'da da kolayca bulunabilmesi için `grafikler/` klasöründe topladım. Burada kelime sıklığı, masal uzunlukları, farklı kelime sayıları ve kelime bulutunun **özet gösterimi** yer alıyor. İki CSV tablosunu da ekledim.
-
-**Küçük bir not:** `grafikler/` içindeki SVG görselleri Colab'dan çıkan sayılarla hazırladım; Colab'da çizilen asıl PNG dosyalarının birebir aynısı değiller. Asıl PNG grafiklerini görmek veya yeniden üretmek için `analiz/masal_analizi.ipynb` dosyasını Google Colab'da çalıştırmak gerekiyor. Notebook'un sonundaki hücre bu görselleri ZIP olarak indiriyor.
-
-Bu final çalışmasında yeni eklenen bölümler şunlar: masalların metin analizi, kelime karşılaştırmaları ve Türkçe masal kitapları için Open Library API araması. Sekiz masalın kendisi internet olmadan açılabilir; API'den kitap getirebilmek için internet gerekiyor.
-
-## Masalların kaynakları
-
-Masalların kaynak bağlantılarını web sitesinin **Kaynaklar** bölümüne ve önceki vize raporuna ekledim. Sitedeki metinler geleneksel masalların çocuklar için sadeleştirilmiş uyarlamalarıdır.
-
-## Bağlantı
-
-**GitHub deposu:** https://github.com/ashyrjumayevallanazar-art/T-rk-masallar-derlemesi
-
-**Hazırlayan:** Allanazar Ashyrjumayev  
-**Öğrenci no:** 86230057  
-**Ders:** Programlamaya Giriş
-
+**Allanazar Ashyrjumayev**  
+Öğrenci numarası: 86230057  
+Programlamaya Giriş

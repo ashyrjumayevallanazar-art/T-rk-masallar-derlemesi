@@ -1,13 +1,17 @@
-# Masal Sandığı – Analiz grafikleri
+# Masal Sandığı – Google Colab grafikleri
 
-Bu klasörde, Google Colab'da sekiz masal için hesaplanan **gerçek sayılardan** hazırladığım görseller ve iki tablo bulunuyor.
+Bu klasör, sekiz masalla Google Colab'da yaptığım metin analizinin sonuçlarını bir arada tutmak için hazırlandı.
 
-- `kelime_sikliklari.svg`: En sık kullanılan 15 kelimenin sayıları.
-- `masal_uzunluklari.svg`: Sekiz masalın uzunlukları.
-- `farkli_kelimeler.svg`: Masallardaki farklı kelime sayıları.
-- `kelime_bulutu_ozet.svg`: En sık geçen 15 kelimeden oluşturduğum küçük özet. **Colab'daki asıl WordCloud görselinin aynısı değil.**
-- `masal_istatistikleri.csv` ve `anahtar_kelimeler.csv`: Colab'dan çıkan sayısal tablolar.
+**Google Colab'da oluşturduğum gerçek görsellerin adları:**
+- `kelime_sikliklari.png` – En sık kullanılan 15 kelime
+- `masal_uzunluklari.png` – Masalların uzunlukları
+- `farkli_kelimeler.png` – Farklı kelime sayıları
+- `kelime_bulutu.png` – WordCloud ile kelime bulutu
 
-**Asıl PNG grafiklerini** üretmek ve indirmek için `../analiz/masal_analizi.ipynb` dosyasını Google Colab'da çalıştırmak gerekiyor. Notebook'un son hücresi PNG'ler de dahil bütün analiz çıktılarının ZIP dosyasını indiriyor.
+Bu dört PNG dosyasını Colab'dan indirdim. GitHub'a yüklenmeleri gerektiği için isimlerini burada belirttim. **GitHub'daki klasörde dosyalar yoksa henüz yüklenmemişlerdir.** Sitede de bu durum açıkça gösteriliyor.
 
-Web sayfasındaki "Masalların Kelime Dünyası" bölümü Colab'ın `../veriler/analiz_sonuclari.json` içindeki sonuçlarını gösteriyor. Bu klasördeki SVG'ler de aynı sayılardan hazırlanmış görsel özetlerdir.
+`masal_istatistikleri.csv` ve `anahtar_kelimeler.csv` dosyaları Google Colab'da hazırladığım tabloların verileridir.
+
+**Grafikleri tekrar oluşturmak için:** `../analiz/masal_analizi.ipynb` dosyasını Google Colab'da açıp hücreleri çalıştırmak yeterli.
+
+Önceden eklediğim SVG özetleri kaldırdım. Çünkü hocamız grafiklerin Colab'da hazırlanmasını istiyor ve aynı verileri ikinci kez başka yerde çizmenin bir faydası yok.
