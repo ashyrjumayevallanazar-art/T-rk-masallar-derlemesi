@@ -1,0 +1,183 @@
+{
+  "aciklama": "Google Colab'da masal metinlerinden hesaplanan sonuçlar. Kelimeler köklerine ayrılmadı.",
+  "genel": {
+    "masal_sayisi": 8,
+    "toplam_kelime": 3604,
+    "en_sik_kelimeler": [
+      {
+        "kelime": "küçük",
+        "adet": 26
+      },
+      {
+        "kelime": "varmış",
+        "adet": 23
+      },
+      {
+        "kelime": "keloğlan",
+        "adet": 19
+      },
+      {
+        "kelime": "padişah",
+        "adet": 18
+      },
+      {
+        "kelime": "adam",
+        "adet": 17
+      },
+      {
+        "kelime": "vermiş",
+        "adet": 17
+      },
+      {
+        "kelime": "nardaniye",
+        "adet": 16
+      },
+      {
+        "kelime": "şehzade",
+        "adet": 15
+      },
+      {
+        "kelime": "uzun",
+        "adet": 14
+      },
+      {
+        "kelime": "kız",
+        "adet": 14
+      },
+      {
+        "kelime": "büyük",
+        "adet": 13
+      },
+      {
+        "kelime": "çıkmış",
+        "adet": 12
+      },
+      {
+        "kelime": "tilki",
+        "adet": 12
+      },
+      {
+        "kelime": "sormuş",
+        "adet": 12
+      },
+      {
+        "kelime": "yola",
+        "adet": 11
+      }
+    ]
+  },
+  "masallar": [
+    {
+      "id": "dort-ogut",
+      "title": "Dört Öğüt",
+      "category": "Akıl",
+      "kelime_sayisi": 550,
+      "farkli_kelime_sayisi": 396,
+      "anahtar_kelimeler": [
+        "öğüt",
+        "adam",
+        "köyüne",
+        "bilmediğin",
+        "evin"
+      ]
+    },
+    {
+      "id": "degirmenci-tilki",
+      "title": "Değirmenci ile Tilki",
+      "category": "Kurnazlık",
+      "kelime_sayisi": 426,
+      "farkli_kelime_sayisi": 308,
+      "anahtar_kelimeler": [
+        "tilki",
+        "değirmenci",
+        "çak",
+        "tavuk",
+        "değirmenciyle"
+      ]
+    },
+    {
+      "id": "fatmacik-yusufcuk",
+      "title": "Fatmacık ile Yusufçuk",
+      "category": "Dayanışma",
+      "kelime_sayisi": 420,
+      "farkli_kelime_sayisi": 302,
+      "anahtar_kelimeler": [
+        "fatmacık",
+        "yusufçuk",
+        "nine",
+        "onları",
+        "geyik"
+      ]
+    },
+    {
+      "id": "altin-bulbul",
+      "title": "Keloğlan ve Altın Bülbül",
+      "category": "Macera",
+      "kelime_sayisi": 523,
+      "farkli_kelime_sayisi": 375,
+      "anahtar_kelimeler": [
+        "bülbül",
+        "altın bülbül",
+        "keloğlan",
+        "altın",
+        "kuşu"
+      ]
+    },
+    {
+      "id": "tuz-kadar-sevgi",
+      "title": "Tuz Kadar Sevgi",
+      "category": "Değerler",
+      "kelime_sayisi": 503,
+      "farkli_kelime_sayisi": 331,
+      "anahtar_kelimeler": [
+        "tuz",
+        "kızının",
+        "padişah",
+        "seviyorum",
+        "eksik"
+      ]
+    },
+    {
+      "id": "uc-turunclar",
+      "title": "Üç Turunçlar",
+      "category": "Macera",
+      "kelime_sayisi": 402,
+      "farkli_kelime_sayisi": 283,
+      "anahtar_kelimeler": [
+        "şehzade",
+        "peri",
+        "peri kızı",
+        "turuncu",
+        "devin"
+      ]
+    },
+    {
+      "id": "nardaniye",
+      "title": "Nardaniye Hanım",
+      "category": "Değerler",
+      "kelime_sayisi": 373,
+      "farkli_kelime_sayisi": 278,
+      "anahtar_kelimeler": [
+        "nardaniye",
+        "nin",
+        "kırk",
+        "nardaniye nin",
+        "ışığına"
+      ]
+    },
+    {
+      "id": "keloglan-nohut",
+      "title": "Keloğlan Masalı (Bir Nohut)",
+      "category": "Kurnazlık",
+      "kelime_sayisi": 407,
+      "farkli_kelime_sayisi": 296,
+      "anahtar_kelimeler": [
+        "keloğlan",
+        "nohut",
+        "gerçek",
+        "tek nohut",
+        "vermiş keloğlan"
+      ]
+    }
+  ]
+}

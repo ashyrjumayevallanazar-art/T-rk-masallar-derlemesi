@@ -48,6 +48,22 @@ Favoriler ve okundu işaretleri tarayıcının `localStorage` alanına kaydedilm
 
 Bu ödevde amacım sitenin özelliklerini değiştirmek değil, aynı projeyi hocamızın istediği gibi **harici CSS ve JavaScript dosyalarıyla** çalışır duruma getirmekti.
 
+## Final projesi – Masalların kelime dünyası
+
+Final çalışması için aynı Masal Sandığı sitesini geliştirmeye devam ediyorum. Sekiz masalın metinlerini **Google Colab'da Python ile analiz ettim**. Hangi kelimelerin en çok geçtiğini, masalların uzunluklarını, farklı kelime sayılarını ve masallardaki anahtar kelimeleri karşılaştırdım. Bu sonuçları sitenin **Masalların Kelime Dünyası** bölümüne ekledim.
+
+Bu bölümde bir kelime görünümü, sık kullanılan kelimeleri gösteren çubuklar ve sekiz masalın uzunluk karşılaştırması bulunuyor. Ayrıca bir masal seçilince o masalın kelime sayısı ve otomatik seçilen anahtar kelimeleri görünüyor. İstenirse oradan doğrudan masalı okumak da mümkün.
+
+Analiz işlemleri ve asıl grafik dosyaları **Google Colab'da** hazırlandı. Web sayfası analiz yapmıyor; Colab'dan çıkan sayıları kendi tasarımına uygun olarak gösteriyor. Kelime kökleri birleştirilmediği için “yol” ve “yolda” gibi sözcükler ayrı sayılıyor. Otomatik anahtar kelimeler arasında tek başına anlamı az olan ifadeler de bulunabilir.
+
+İlgili dosyalar:
+- `analiz/masal_analizi.ipynb` – Python kodlarım ve grafik üretme adımları
+- `veriler/masallar.json` – Sekiz masalın metinleri
+- `veriler/analiz_sonuclari.json` – Colab'dan çıkan gerçek analiz sonuçları
+- `script.js` – Analiz sonuçlarının sayfada gösterilmesi
+
+Bu aşamada API eklemedim. Final yönergesindeki API bölümü bir sonraki aşamada yapılacak.
+
 ## Masalların kaynakları
 
 Masalların kaynak bağlantılarını web sitesinin **Kaynaklar** bölümüne ve önceki vize raporuna ekledim. Sitedeki metinler geleneksel masalların çocuklar için sadeleştirilmiş uyarlamalarıdır.
