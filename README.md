@@ -12,7 +12,7 @@ Final projesinde aynı site üzerinden devam ettim. Bu kez masalların metinleri
 - `analiz/masal_analizi.ipynb`: Google Colab'da kullandığım Python kodları.
 - `veriler/masallar.json`: Sitedeki sekiz masalın metinleri.
 - `veriler/analiz_sonuclari.json`: Colab'da elde ettiğim sayılar.
-- `grafikler/`: Analiz tabloları. Colab'dan indirilen özgün PNG grafiklerini de bu klasöre eklemek gerekiyor.
+- `grafikler/`: Google Colab'da oluşturduğum dört özgün PNG grafik ve analiz tabloları.
 - `README.md`: Projemi anlattığım bu dosya.
 
 Depoda önceki vize çalışmamın PDF raporu ve `main.tex` dosyası da var.
@@ -33,7 +33,7 @@ Analizde toplam **3.604 kelime** çıktı. En uzun masal **Dört Öğüt (550 ke
 
 Kelime bulutunda sık geçen kelimeler daha büyük görünüyor. Bence “varmış” kelimesinin sık çıkması masalların anlatım şekliyle ilgili. Bazı otomatik anahtar kelimeler ise tek başına anlamlı çıkmadı. Örneğin “nin” ifadesi önemli bir anahtar kelime sayılmaz. Çünkü bu analiz Türkçe kelimelerin eklerini ayrıntılı olarak incelemiyor.
 
-**Önemli:** Analiz ve özgün PNG grafiklerin tamamını Google Colab'da oluşturdum. Web sitesinde bu PNG'leri göstermek üzere dosya yolları bulunuyor. PNG'ler GitHub'a yüklenmediğinde site bu durumu belirtiyor; başka bir grafik uydurup göstermiyor.
+**Önemli:** Analizi ve dört özgün PNG grafiğini Google Colab'da hazırladım. Grafikleri `grafikler/` klasörüne yükledim. Web sitesinin “Masalların Kelime Dünyası” bölümünde doğrudan bu görseller gösteriliyor.
 
 ## Kitap arama bölümü
 

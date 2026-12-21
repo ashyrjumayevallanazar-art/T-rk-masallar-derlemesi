@@ -8,7 +8,7 @@ Bu klasör, sekiz masalla Google Colab'da yaptığım metin analizinin sonuçlar
 - `farkli_kelimeler.png` – Farklı kelime sayıları
 - `kelime_bulutu.png` – WordCloud ile kelime bulutu
 
-Bu dört PNG dosyasını Colab'dan indirdim. GitHub'a yüklenmeleri gerektiği için isimlerini burada belirttim. **GitHub'daki klasörde dosyalar yoksa henüz yüklenmemişlerdir.** Sitede de bu durum açıkça gösteriliyor.
+Bu dört PNG dosyasını Google Colab'dan indirip GitHub'daki bu klasöre yükledim. Web sitesinin analiz bölümünde bu görseller kullanılıyor.
 
 `masal_istatistikleri.csv` ve `anahtar_kelimeler.csv` dosyaları Google Colab'da hazırladığım tabloların verileridir.
 
