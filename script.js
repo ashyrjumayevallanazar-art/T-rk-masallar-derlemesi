@@ -102,3 +102,128 @@ function renderColabAnalysis(){
   });
 }
 renderColabAnalysis();
+
+/* FINAL: Masal kitabi arama – Open Library Search API
+   Bu bolum gercek API sonucunu gosterir, ornek kitap listesi kullanmaz. */
+function setupBookDiscovery(){
+  const form=document.getElementById("bookSearchForm");
+  if(!form)return;
+  const field=document.getElementById("bookQuery");
+  const button=document.getElementById("bookSearchButton");
+  const status=document.getElementById("bookStatus");
+  const results=document.getElementById("bookResults");
+  let currentController=null;
+  let searchNumber=0;
+
+  function createEl(tag,className,textValue){
+    const node=document.createElement(tag);
+    if(className)node.className=className;
+    if(textValue!==undefined)node.textContent=textValue;
+    return node;
+  }
+  function coverPlaceholder(title){
+    return createEl("div","book-no-cover",title);
+  }
+  function createBookCard(book){
+    const card=createEl("article","book-result");
+    const coverBox=createEl("div","book-result-cover");
+    const title=String(book.title||"Kitap adı belirtilmemiş");
+    const coverId=Number(book.cover_i);
+    if(Number.isSafeInteger(coverId)&&coverId>0){
+      const img=document.createElement("img");
+      img.src="https://covers.openlibrary.org/b/id/"+coverId+"-M.jpg?default=false";
+      img.alt=title+" kitap kapağı";
+      img.loading="lazy";
+      img.addEventListener("error",()=>coverBox.replaceChildren(coverPlaceholder("Kapak görseli yok")));
+      coverBox.append(img);
+    }else{
+      coverBox.append(coverPlaceholder("Kapak görseli yok"));
+    }
+
+    const info=createEl("div","book-result-info");
+    info.append(createEl("h3","",title));
+    const author=Array.isArray(book.author_name)
+      ?book.author_name.filter(v=>typeof v==="string"&&v.trim()).slice(0,2).join(", ")
+      :"";
+    info.append(createEl("p","",author||"Yazar bilgisi bulunamadı."));
+    const year=Number(book.first_publish_year);
+    info.append(createEl("p","book-year",Number.isSafeInteger(year)&&year>0?"İlk yayımlanma: "+year:"Yıl bilgisi bulunamadı."));
+    let key=typeof book.key==="string"?book.key:"";
+    if(/^OL\d+W$/.test(key))key="/works/"+key;
+    if(/^\/works\/OL\d+W$/.test(key)){
+      const link=createEl("a","","Open Library'de incele ↗");
+      link.href="https://openlibrary.org"+key;
+      link.target="_blank";link.rel="noopener noreferrer";
+      info.append(link);
+    }
+    card.append(coverBox,info);
+    return card;
+  }
+
+  async function searchBooks(value){
+    const query=value.trim();
+    if(query.length<2){
+      status.textContent="Aramak için en az iki harf yaz.";
+      field.focus();
+      return;
+    }
+    if(currentController)currentController.abort();
+    const controller=new AbortController();
+    currentController=controller;
+    const mySearch=++searchNumber;
+    button.disabled=true;
+    button.textContent="Aranıyor…";
+    results.replaceChildren();
+    status.textContent="Open Library'den kitaplar aranıyor…";
+    const timer=setTimeout(()=>controller.abort(),12000);
+
+    try{
+      const params=new URLSearchParams({
+        q:query,
+        fields:"key,title,author_name,first_publish_year,cover_i",
+        limit:"12"
+      });
+      const response=await fetch("https://openlibrary.org/search.json?"+params.toString(),{
+        signal:controller.signal,
+        headers:{Accept:"application/json"}
+      });
+      if(!response.ok)throw new Error("HTTP "+response.status);
+      const data=await response.json();
+      if(mySearch!==searchNumber)return;
+      if(!data||!Array.isArray(data.docs))throw new Error("Geçersiz yanıt");
+      const books=data.docs.filter(item=>item&&typeof item.title==="string"&&item.title.trim()).slice(0,12);
+      books.forEach(book=>results.append(createBookCard(book)));
+      if(!books.length){
+        status.textContent="Bu aramada kitap bulunamadı. Başka bir kelime dene.";
+      }else{
+        const total=Number(data.num_found??data.numFound);
+        const totalMessage=Number.isFinite(total)?" (toplam "+total.toLocaleString("tr-TR")+" sonuç)":"";
+        status.textContent=books.length+" kitap gösteriliyor"+totalMessage+". Kitap bilgileri Open Library'den alındı.";
+      }
+    }catch(error){
+      if(mySearch!==searchNumber)return;
+      status.textContent=controller.signal.aborted
+        ?"Bağlantı uzun sürdü. İnternetini kontrol edip yeniden deneyebilirsin."
+        :"Kitap bilgileri şu anda alınamadı. İnternet bağlantını kontrol edip tekrar dene.";
+    }finally{
+      clearTimeout(timer);
+      if(mySearch===searchNumber){
+        button.disabled=false;
+        button.textContent="Kitap ara ↗";
+        currentController=null;
+      }
+    }
+  }
+
+  form.addEventListener("submit",event=>{
+    event.preventDefault();
+    searchBooks(field.value);
+  });
+  document.querySelectorAll("[data-book-query]").forEach(example=>{
+    example.addEventListener("click",()=>{
+      field.value=example.dataset.bookQuery;
+      searchBooks(field.value);
+    });
+  });
+}
+setupBookDiscovery();

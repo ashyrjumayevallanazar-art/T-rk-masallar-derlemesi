@@ -62,7 +62,19 @@ Analiz işlemleri ve asıl grafik dosyaları **Google Colab'da** hazırlandı. W
 - `veriler/analiz_sonuclari.json` – Colab'dan çıkan gerçek analiz sonuçları
 - `script.js` – Analiz sonuçlarının sayfada gösterilmesi
 
-Bu aşamada API eklemedim. Final yönergesindeki API bölümü bir sonraki aşamada yapılacak.
+## Final projesi – Masal kitapları keşfet
+
+Masal metinlerini inceledikten sonra siteye bir de **Masal Kitapları Keşfet** bölümü ekledim. Çünkü sitemde sekiz masal var; bunları okuyan birinin başka masal kitaplarını da araştırabilmesini istedim.
+
+Bu bölümde **Open Library API** kullanılıyor. Arama kutusuna bir kitap adı ya da konu yazınca JavaScript, Open Library'ye bir istek gönderiyor. API'den gelen kitap adını, yazarı, ilk yayımlanma yılını ve varsa kapak resmini kartlar hâlinde gösteriyor. Her kitabın Open Library sayfasına gitmek için bağlantısı da bulunuyor.
+
+Örnek olarak “Turkish fairy tales”, “Nasreddin Hodja” ve “fairy tales” aramaları ekledim. Bunlar hazır kitap verileri değil, yalnızca arama önerileri. Kitapların bilgileri **arama sırasında API'den** geliyor. Bu nedenle internet bağlantısı gerekiyor. API yanıt vermezse veya arama sonucu bulunmazsa sayfada açıklayıcı bir mesaj görünüyor; kendi sekiz masalımız bundan etkilenmiyor.
+
+Bu API'yi seçmemin nedeni, masal temamıza uygun bir kitap arşivi sunması ve kullanıcıların farklı masal kitaplarını keşfetmesini sağlaması. `script.js` içinde arama isteği, gelen JSON verisinin okunması ve kitap kartlarının oluşturulması yer alıyor.
+
+Kullandığım kaynaklar:
+- Open Library Search API: https://openlibrary.org/dev/docs/api/search
+- Open Library Covers API: https://openlibrary.org/dev/docs/api/covers
 
 ## Masalların kaynakları
 

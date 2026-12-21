@@ -10,7 +10,7 @@
 </head>
 <body>
 <a class="skip" href="#masallar">Masallara geç</a>
-<header class="site-head"><div class="wrap head-inner"><a class="brand" href="#ust"><span class="seal" aria-hidden="true">MS</span><span>Masal Sandığı</span></a><nav class="nav" aria-label="Ana gezinme"><a href="#masallar">Masallar</a><a href="#kelime-dunyasi">Kelime analizi</a><a href="#kaynaklar">Kaynaklar</a></nav></div></header>
+<header class="site-head"><div class="wrap head-inner"><a class="brand" href="#ust"><span class="seal" aria-hidden="true">MS</span><span>Masal Sandığı</span></a><nav class="nav" aria-label="Ana gezinme"><a href="#masallar">Masallar</a><a href="#kelime-dunyasi">Kelime analizi</a><a href="#kitap-kesfi">Kitap keşfi</a><a href="#kaynaklar">Kaynaklar</a></nav></div></header>
 <main id="ust">
 <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner"><div><div class="eyebrow">Anadolu'dan hikâyeler</div><h1 id="hero-title">Bir sandık dolusu <em>masal.</em></h1><p class="lead">Kimi zaman bir öğüt, kimi zaman uzun bir yolculuk... Türk masallarından seçtiğimiz hikâyeleri aç, oku ve beğendiklerini kendi küçük arşivinde sakla.</p><div class="actions"><a class="btn dark" href="#masallar">Sandığı aç <span aria-hidden="true">↗</span></a><button class="btn ghost" type="button" id="randomTop">Bana bir masal seç</button></div><p class="trust">İnternetsiz çalışır · 8 masal · Kayıtlar yalnızca bu tarayıcıda saklanır</p></div><div class="book-stage" aria-label="Eski bir masal kitabını temsil eden dekoratif çizim" role="img"><span class="little-star a" aria-hidden="true">✧</span><div class="book"><div class="book-title">Masal<br>Sandığı<span>Anadolu'dan seçmeler</span></div></div><span class="little-star b" aria-hidden="true">✦</span></div></div></section>
 <section class="strip" aria-label="Arşiv özeti"><div class="wrap strip-inner"><span><strong id="totalCount">8</strong> Masal</span><span><strong id="favoriteCount">0</strong> Favorim</span><span><strong id="readCount">0</strong> Okuduğum</span><span class="note">Her hikâyenin ayrı bir anahtarı vardır.</span></div></section>
@@ -76,8 +76,36 @@
 </section>
 
 <section class="info section" id="nasil"><div class="wrap"><div class="small-title">Nasıl kullanılır?</div><h2>Okumak için üç küçük adım.</h2><div class="info-grid"><div class="info-item"><b>01</b><h3>Bir masal bul</h3><p>Arama kutusunu ya da tür seçimini kullan. Dilersen rastgele masal düğmesine bas.</p></div><div class="info-item"><b>02</b><h3>Keyifle oku</h3><p>Masalı ayrı pencerede aç, yazı boyutunu ayarla ve önceki ya da sonraki hikâyeye geç.</p></div><div class="info-item"><b>03</b><h3>Kendine ayır</h3><p>Sevdiklerini kalple işaretle. Bitirdiklerini okundu olarak kaydet; sonraki ziyaretinde de burada kalsın.</p></div></div></div></section>
+
+<section class="section book-discovery" id="kitap-kesfi" aria-labelledby="book-discovery-title">
+  <div class="wrap">
+    <div class="book-discovery-heading">
+      <div class="small-title">Masal Sandığı · Kitap keşfi</div>
+      <h2 id="book-discovery-title">Bir de kitaplara <em>bakalım.</em></h2>
+      <p>Buradaki sekiz masalı okuduktan sonra başka masal kitaplarını da merak edebilirsin. Bu bölümde Open Library'nin kitap arşivinden kitap arayabiliyorsun.</p>
+    </div>
+    <div class="book-search-box">
+      <form id="bookSearchForm" autocomplete="off">
+        <label for="bookQuery">Kitap adı veya konu yaz</label>
+        <div class="book-search-line">
+          <input type="search" id="bookQuery" name="bookQuery" value="Turkish fairy tales" placeholder="Örn: Turkish fairy tales" maxlength="80" required>
+          <button type="submit" id="bookSearchButton" class="btn dark">Kitap ara ↗</button>
+        </div>
+      </form>
+      <div class="book-suggestions">
+        <span>Örnek aramalar:</span>
+        <button type="button" data-book-query="Turkish fairy tales">Türk masalları</button>
+        <button type="button" data-book-query="Nasreddin Hodja">Nasreddin Hoca</button>
+        <button type="button" data-book-query="fairy tales">Dünya masalları</button>
+      </div>
+      <p class="book-api-explain"><strong>Bu bölüm nasıl çalışıyor?</strong> Arama yaptığında JavaScript, <a href="https://openlibrary.org/dev/docs/api/search" target="_blank" rel="noopener noreferrer">Open Library API</a> üzerinden kitap bilgilerini alıyor. Kitap adı, yazar, basım yılı ve varsa kapak görselini gösteriyor. Kitap bilgileri internetten geldiği için bu bölümde bağlantı gerekli; kendi sekiz masalımızı okumak içinse internet gerekmiyor.</p>
+    </div>
+    <p id="bookStatus" class="book-status" role="status" aria-live="polite">Kitapları görmek için bir arama yap.</p>
+    <div id="bookResults" class="book-results" aria-label="Open Library kitap arama sonuçları"></div>
+  </div>
+</section>
 <section class="sources" id="kaynaklar"><div class="wrap"><div class="small-title">Kaynak notu</div><h2>Bu masallar nereden geldi?</h2><p>Masallar geleneksel anlatılardan hareketle çocuklara uygun biçimde yeniden kurgulanmıştır. Bazı ayrıntılar sadeleştirilmiş, bazı sahneler değiştirilmiştir. Buradaki genişletilmiş anlatımlar, çocuklara uygun olacak biçimde yeniden düzenlenmiş uyarlamalardır; kaynakların birebir tam metinleri değildir. Buradaki metinler, uzun anlatıların ders projesi için hazırlanmış kısa yeniden anlatımlarıdır; kaynakların birebir kopyası değildir. Her masalın özgün derleme bağlantısını okumak için internet gerekir, fakat bu sayfanın masalları internetsiz açılır.</p><ol class="source-list" id="sourceList"></ol><p>Teknik başvuru: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN CSS</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">MDN JavaScript</a>.</p></div></section>
-</main><footer class="site-footer"><div class="wrap footer-inner"><span>Masal Sandığı · Programlamaya Giriş vize çalışması</span><span>Tek dosya, küçük bir arşiv.</span></div></footer>
+</main><footer class="site-footer"><div class="wrap footer-inner"><span>Masal Sandığı · Programlamaya Giriş final çalışması</span><span>Masallar, kelimeler ve kitaplar.</span></div></footer>
 <dialog id="reader" aria-labelledby="readerTitle"><div class="progress" id="progress" aria-hidden="true"></div><div class="dialog-top"><span id="readerCategory" class="dialog-tag"></span><button class="close" type="button" id="closeReader" aria-label="Okuma penceresini kapat">×</button></div><div id="readerScroll" class="dialog-main"><img class="reader-cover" id="readerCover" alt="" width="600" height="440"><h2 id="readerTitle"></h2><p class="dialog-explain" id="readerDesc"></p><div class="reader-text" id="readerText"></div><p style="font-size:12px;color:var(--muted);margin-top:28px" id="readerSource"></p></div><div class="dialog-controls"><div class="ctrl-group"><button class="mini" id="decrease" type="button" aria-label="Yazıyı küçült">A−</button><button class="mini" id="increase" type="button" aria-label="Yazıyı büyüt">A+</button><button class="mini" id="readerFavorite" type="button" aria-pressed="false">♡ Favori</button><button class="mini" id="readerRead" type="button" aria-pressed="false">✓ Okudum</button></div><div class="ctrl-group"><button class="mini" id="previous" type="button">← Önceki</button><button class="mini" id="next" type="button">Sonraki →</button></div></div></dialog>
 <span id="message" role="status" aria-live="polite"></span>
 <script src="script.js" defer></script>
