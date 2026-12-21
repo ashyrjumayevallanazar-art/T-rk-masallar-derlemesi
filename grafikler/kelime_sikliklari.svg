@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sekiz masalda en çok kullanılan 15 kelime" width="1200" height="830" viewBox="0 0 1200 830">
+ <rect width="1200" height="830" fill="#f7f0e4"/>
+ <text x="56" y="52" font-family="Georgia,serif" font-size="36" fill="#342820">Sekiz masalda en çok kullanılan 15 kelime</text>
+ <text x="58" y="83" font-family="Arial,sans-serif" font-size="17" fill="#74685b">Durak kelimeler çıkarıldı. Sayılar Colab sonuçlarından alındı.</text>
+ <rect x="320" y="110.0" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="110.0" width="770.00" height="28.5" rx="5" fill="#235d58"/>
+<text x="1100" y="126.0" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">26</text>
+<rect x="320" y="154.5" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="154.5" width="681.15" height="28.5" rx="5" fill="#235d58"/>
+<text x="1011.1538461538461" y="170.6" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">23</text>
+<rect x="320" y="199.1" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="199.1" width="562.69" height="28.5" rx="5" fill="#235d58"/>
+<text x="892.6923076923076" y="215.1" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">19</text>
+<rect x="320" y="243.6" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="243.6" width="533.08" height="28.5" rx="5" fill="#235d58"/>
+<text x="863.0769230769231" y="259.6" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">18</text>
+<rect x="320" y="288.1" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="288.1" width="503.46" height="28.5" rx="5" fill="#235d58"/>
+<text x="833.4615384615385" y="304.2" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">17</text>
+<rect x="320" y="332.7" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="332.7" width="503.46" height="28.5" rx="5" fill="#235d58"/>
+<text x="833.4615384615385" y="348.7" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">17</text>
+<rect x="320" y="377.2" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="377.2" width="473.85" height="28.5" rx="5" fill="#235d58"/>
+<text x="803.8461538461538" y="393.2" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">16</text>
+<rect x="320" y="421.7" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="421.7" width="444.23" height="28.5" rx="5" fill="#235d58"/>
+<text x="774.2307692307692" y="437.8" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">15</text>
+<rect x="320" y="466.3" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="466.3" width="414.62" height="28.5" rx="5" fill="#235d58"/>
+<text x="744.6153846153845" y="482.3" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">14</text>
+<rect x="320" y="510.8" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="510.8" width="414.62" height="28.5" rx="5" fill="#235d58"/>
+<text x="744.6153846153845" y="526.8" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">14</text>
+<rect x="320" y="555.3" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="555.3" width="385.00" height="28.5" rx="5" fill="#235d58"/>
+<text x="715" y="571.4" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">13</text>
+<rect x="320" y="599.9" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="599.9" width="355.38" height="28.5" rx="5" fill="#235d58"/>
+<text x="685.3846153846155" y="615.9" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">12</text>
+<rect x="320" y="644.4" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="644.4" width="355.38" height="28.5" rx="5" fill="#235d58"/>
+<text x="685.3846153846155" y="660.4" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">12</text>
+<rect x="320" y="688.9" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="688.9" width="355.38" height="28.5" rx="5" fill="#235d58"/>
+<text x="685.3846153846155" y="705.0" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">12</text>
+<rect x="320" y="733.5" width="770" height="28.5" rx="5" fill="#eaddcc"/>
+<rect x="320" y="733.5" width="325.77" height="28.5" rx="5" fill="#235d58"/>
+<text x="655.7692307692307" y="749.5" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">11</text><text x="304" y="134.9" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">küçük</text>
+<text x="304" y="179.5" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">varmış</text>
+<text x="304" y="224.0" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">keloğlan</text>
+<text x="304" y="268.5" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">padişah</text>
+<text x="304" y="313.1" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">adam</text>
+<text x="304" y="357.6" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">vermiş</text>
+<text x="304" y="402.1" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">nardaniye</text>
+<text x="304" y="446.7" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">şehzade</text>
+<text x="304" y="491.2" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">uzun</text>
+<text x="304" y="535.7" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">kız</text>
+<text x="304" y="580.3" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">büyük</text>
+<text x="304" y="624.8" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">çıkmış</text>
+<text x="304" y="669.3" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">tilki</text>
+<text x="304" y="713.9" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">sormuş</text>
+<text x="304" y="758.4" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" fill="#463b32">yola</text>
+ <text x="1148" y="806" text-anchor="end" fill="#74685b" font-family="Arial,sans-serif" font-size="15">Kaynak: Google Colab · Masal Sandığı · 8 masal</text>
+ </svg>

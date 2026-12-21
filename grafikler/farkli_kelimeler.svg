@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Masallardaki farklı kelimeler" width="1200" height="660" viewBox="0 0 1200 660">
+ <rect width="1200" height="660" fill="#f7f0e4"/>
+ <text x="56" y="52" font-family="Georgia,serif" font-size="36" fill="#342820">Masallardaki farklı kelimeler</text>
+ <text x="58" y="83" font-family="Arial,sans-serif" font-size="17" fill="#74685b">Her masalda geçen benzersiz yazılışların sayısı</text>
+ <rect x="320" y="110.0" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="110.0" width="770.00" height="39.8" rx="5" fill="#235d58"/>
+<text x="1100" y="132.4" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">396</text>
+<rect x="320" y="172.3" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="172.3" width="729.17" height="39.8" rx="5" fill="#235d58"/>
+<text x="1059.1666666666667" y="194.7" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">375</text>
+<rect x="320" y="234.5" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="234.5" width="643.61" height="39.8" rx="5" fill="#235d58"/>
+<text x="973.6111111111111" y="256.9" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">331</text>
+<rect x="320" y="296.8" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="296.8" width="598.89" height="39.8" rx="5" fill="#235d58"/>
+<text x="928.8888888888889" y="319.2" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">308</text>
+<rect x="320" y="359.0" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="359.0" width="587.22" height="39.8" rx="5" fill="#235d58"/>
+<text x="917.2222222222223" y="381.4" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">302</text>
+<rect x="320" y="421.3" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="421.3" width="575.56" height="39.8" rx="5" fill="#235d58"/>
+<text x="905.5555555555555" y="443.7" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">296</text>
+<rect x="320" y="483.5" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="483.5" width="550.28" height="39.8" rx="5" fill="#235d58"/>
+<text x="880.2777777777778" y="505.9" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">283</text>
+<rect x="320" y="545.8" width="770" height="39.8" rx="5" fill="#eaddcc"/>
+<rect x="320" y="545.8" width="540.56" height="39.8" rx="5" fill="#235d58"/>
+<text x="870.5555555555555" y="568.2" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#463b32">278</text><text x="304" y="144.9" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Dört Öğüt</text>
+<text x="304" y="207.1" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Keloğlan ve Altın Bülbül</text>
+<text x="304" y="269.4" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Tuz Kadar Sevgi</text>
+<text x="304" y="331.6" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Değirmenci ile Tilki</text>
+<text x="304" y="393.9" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Fatmacık ile Yusufçuk</text>
+<text x="304" y="456.1" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Keloğlan Masalı (Bir Nohut)</text>
+<text x="304" y="518.4" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Üç Turunçlar</text>
+<text x="304" y="580.6" text-anchor="end" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="18" fill="#463b32">Nardaniye Hanım</text>
+ <text x="1148" y="636" text-anchor="end" fill="#74685b" font-family="Arial,sans-serif" font-size="15">Kaynak: Google Colab · Masal Sandığı · 8 masal</text>
+ </svg>
