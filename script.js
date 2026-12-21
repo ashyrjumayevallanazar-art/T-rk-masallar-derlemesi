@@ -44,13 +44,22 @@ function renderColabAnalysis(){
 
   const cloud=document.getElementById("analysisCloud");
   const largest=words[0].adet;
-  words.forEach((item)=>{
-    const w=document.createElement("span");
-    w.textContent=item.kelime;
-    w.style.fontSize=(16+35*item.adet/largest).toFixed(0)+"px";
-    w.title=item.kelime+" — "+item.adet+" kez";
-    cloud.append(w);
-  });
+  function showCloudWords(){
+    cloud.replaceChildren();
+    words.forEach((item)=>{
+      const w=document.createElement("span");
+      w.textContent=item.kelime;
+      w.style.fontSize=(16+35*item.adet/largest).toFixed(0)+"px";
+      w.title=item.kelime+" — "+item.adet+" kez";
+      cloud.append(w);
+    });
+  }
+  const colabCloud=document.createElement("img");
+  colabCloud.src="grafikler/kelime_bulutu.png";
+  colabCloud.alt="Google Colab'da sekiz masalın kelimelerinden hazırlanan özgün kelime bulutu";
+  colabCloud.loading="lazy";
+  colabCloud.addEventListener("error",showCloudWords,{once:true});
+  cloud.append(colabCloud);
 
   function barRow(container,label,count,maximum){
     const row=document.createElement("div");row.className="analysis-bar-row";

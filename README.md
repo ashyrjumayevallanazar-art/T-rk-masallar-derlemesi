@@ -84,6 +84,9 @@ Kullandığım kaynaklar:
 
 ## Final projesi – Grafikler ve dosyalar
 
+Özgün Colab kelime bulutu `grafikler/kelime_bulutu.png` adıyla yüklendiğinde web sayfası resmi doğrudan gösterecek; dosya henüz yüklenmemişse Colab sayılarına dayanan küçük bir kelime görünümü gösteriliyor.
+
+
 Google Colab'da hazırladığım analiz sonuçlarını GitHub'da da kolayca bulunabilmesi için `grafikler/` klasöründe topladım. Burada kelime sıklığı, masal uzunlukları, farklı kelime sayıları ve kelime bulutunun **özet gösterimi** yer alıyor. İki CSV tablosunu da ekledim.
 
 **Küçük bir not:** `grafikler/` içindeki SVG görselleri Colab'dan çıkan sayılarla hazırladım; Colab'da çizilen asıl PNG dosyalarının birebir aynısı değiller. Asıl PNG grafiklerini görmek veya yeniden üretmek için `analiz/masal_analizi.ipynb` dosyasını Google Colab'da çalıştırmak gerekiyor. Notebook'un sonundaki hücre bu görselleri ZIP olarak indiriyor.

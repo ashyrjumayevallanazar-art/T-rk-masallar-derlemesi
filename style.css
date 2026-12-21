@@ -151,3 +151,7 @@ dialog{border:0;border-radius:10px;padding:0;width:min(730px,calc(100% - 22px));
 .analysis-interpretation p:last-child{margin-bottom:0}
 .analysis-interpretation-foot{font-size:13px!important;color:var(--muted)!important}
 @media(max-width:590px){.analysis-interpretation{padding:20px 16px}.analysis-interpretation h3{font-size:25px}}
+
+/* Colab orijinal kelime bulutu gorseli */
+.analysis-cloud img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:4px}
+.analysis-cloud:has(img){padding:0;min-height:0;background:transparent;border:0}
