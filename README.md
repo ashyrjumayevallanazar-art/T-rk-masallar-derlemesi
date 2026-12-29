@@ -35,6 +35,8 @@ Kelime bulutunda sık geçen kelimeler daha büyük görünüyor. Bence “varm�
 
 **Önemli:** Analizi ve dört özgün PNG grafiğini Google Colab'da hazırladım. Grafikleri `grafikler/` klasörüne yükledim. Web sitesinin “Masalların Kelime Dünyası” bölümünde doğrudan bu görseller gösteriliyor.
 
+Google Colab'daki gerçek grafiklerin GitHub'daki notebook'ta da görülebilmesi için ilgili bölümlere PNG ön izlemelerini ekledim. Bu görseller `grafikler/` klasöründeki **aynı dört özgün dosyaya** bağlı; ayrıca grafik üretilmiyor. Notebook'un kod hücrelerinin çalıştırma çıktıları ise hâlâ kayıtlı değil.
+
 ## Kitap arama bölümü
 
 Siteme **“Bir de kitaplara bakalım”** adlı bir bölüm ekledim. Burada Open Library API'sini kullanarak kitap arayabiliyorum.
